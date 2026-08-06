@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 520" width="100%" role="img" aria-label="İsmail Yankayış - Senior Backend Engineer profile banner">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#F6F8FA"/>
+      <stop offset="1" stop-color="#EEF2F7"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8250DF"/>
+      <stop offset="0.5" stop-color="#0969DA"/>
+      <stop offset="1" stop-color="#1A7F37"/>
+      <animate attributeName="x1" values="0;-.45;0" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;1.45;1" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="violetGlow">
+      <stop offset="0" stop-color="#8250DF" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#8250DF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueGlow">
+      <stop offset="0" stop-color="#0969DA" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#0969DA" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <linearGradient id="shimmer" x1="-1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#8250DF" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#0969DA" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#1A7F37" stop-opacity="0"/>
+      <animate attributeName="x1" values="-1;1" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1180" height="520" rx="24" fill="url(#background)"/>
+  <circle cx="160" cy="80" r="250" fill="url(#violetGlow)">
+    <animateTransform attributeName="transform" type="translate" values="0 0;25 16;0 0" dur="14s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1040" cy="440" r="280" fill="url(#blueGlow)">
+    <animateTransform attributeName="transform" type="translate" values="0 0;-28 -18;0 0" dur="17s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="1.5" y="1.5" width="1177" height="517" rx="22.5" fill="none" stroke="#D0D7DE" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="1177" height="517" rx="22.5" fill="none" stroke="url(#shimmer)" stroke-width="1.5"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <rect x="28" y="28" width="430" height="464" rx="18" fill="#FFFFFF" fill-opacity=".82" stroke="#D0D7DE"/>
+    <circle cx="54" cy="54" r="6" fill="#FF5F57"/>
+    <circle cx="76" cy="54" r="6" fill="#FEBC2E"/>
+    <circle cx="98" cy="54" r="6" fill="#28C840"/>
+    <text x="243" y="59" text-anchor="middle" fill="#59636E" font-size="12">event-driven-backend.arch</text>
+
+    <text x="58" y="104" fill="#59636E" font-size="13" letter-spacing="1.5">PRODUCTION EVENT FLOW</text>
+    <path d="M165 205H205" stroke="#0969DA" stroke-width="2" stroke-dasharray="5 7"/>
+    <path d="M285 230V270H145V310" stroke="#8250DF" stroke-width="2" stroke-dasharray="5 7" fill="none"/>
+    <path d="M285 230V310" stroke="#0969DA" stroke-width="2" stroke-dasharray="5 7"/>
+    <path d="M340 335H365" stroke="#1A7F37" stroke-width="2" stroke-dasharray="5 7"/>
+
+    <g fill="#F6F8FA" stroke="#D0D7DE">
+      <rect x="65" y="180" width="100" height="50" rx="12"/>
+      <rect x="205" y="180" width="160" height="50" rx="12"/>
+      <rect x="95" y="310" width="100" height="50" rx="12"/>
+      <rect x="230" y="310" width="110" height="50" rx="12"/>
+      <rect x="365" y="310" width="66" height="50" rx="12"/>
+    </g>
+    <g text-anchor="middle" font-size="13" font-weight="600">
+      <text x="115" y="211" fill="#1F2328">API</text>
+      <text x="285" y="211" fill="#1F2328">EventBridge</text>
+      <text x="145" y="341" fill="#1F2328">SQS</text>
+      <text x="285" y="341" fill="#1F2328">Lambda</text>
+      <text x="398" y="341" fill="#1F2328">Data</text>
+    </g>
+
+    <g fill="#0969DA" filter="url(#softGlow)">
+      <circle r="5"><animateMotion path="M165 205H205" dur="1.8s" repeatCount="indefinite"/></circle>
+      <circle r="5"><animateMotion path="M285 230V270H145V310" dur="3.2s" repeatCount="indefinite"/></circle>
+      <circle r="5"><animateMotion path="M285 230V310" dur="2.2s" repeatCount="indefinite"/></circle>
+      <circle r="5" fill="#1A7F37"><animateMotion path="M340 335H365" dur="1.5s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <text x="58" y="414" fill="#1A7F37" font-size="13">● healthy</text>
+    <text x="151" y="414" fill="#59636E" font-size="13">reliable · scalable · observable</text>
+    <rect x="58" y="444" width="9" height="16" fill="#0969DA">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+
+    <rect x="482" y="28" width="670" height="464" rx="18" fill="#FFFFFF" fill-opacity=".82" stroke="#D0D7DE"/>
+    <circle cx="508" cy="54" r="6" fill="#FF5F57"/>
+    <circle cx="530" cy="54" r="6" fill="#FEBC2E"/>
+    <circle cx="552" cy="54" r="6" fill="#28C840"/>
+    <text x="817" y="59" text-anchor="middle" fill="#59636E" font-size="12">ismail@backend: ~</text>
+
+    <text x="520" y="106" fill="#59636E" font-size="14">$ whoami</text>
+    <text x="520" y="153" fill="#1F2328" font-size="36" font-weight="700">İsmail Yankayış</text>
+    <text x="520" y="195" fill="url(#accent)" font-size="23" font-weight="700">Senior Backend Engineer</text>
+
+    <text x="520" y="252" fill="#0969DA" font-size="14">~/location</text>
+    <text x="650" y="252" fill="#1F2328" font-size="14">Denizli, Türkiye</text>
+    <text x="520" y="282" fill="#0969DA" font-size="14">~/focus</text>
+    <text x="650" y="282" fill="#1F2328" font-size="14">AWS · serverless · backend architecture</text>
+    <text x="520" y="312" fill="#0969DA" font-size="14">~/linkedin</text>
+    <text x="650" y="312" fill="#1F2328" font-size="14">linkedin.com/in/ismailyankayis</text>
+    <text x="520" y="342" fill="#0969DA" font-size="14">~/email</text>
+    <text x="650" y="342" fill="#1F2328" font-size="14">ismailyankayis@gmail.com</text>
+
+    <text x="520" y="382" fill="#59636E" font-size="12" letter-spacing="1.5">CORE STACK</text>
+    <g fill="#F6F8FA" stroke="url(#accent)">
+      <rect x="520" y="400" width="100" height="32" rx="16"/>
+      <rect x="632" y="400" width="110" height="32" rx="16"/>
+      <rect x="754" y="400" width="64" height="32" rx="16"/>
+      <rect x="830" y="400" width="82" height="32" rx="16"/>
+      <rect x="924" y="400" width="68" height="32" rx="16"/>
+      <rect x="1004" y="400" width="116" height="32" rx="16"/>
+    </g>
+    <g fill="#1F2328" text-anchor="middle" font-size="13">
+      <text x="570" y="421">TypeScript</text>
+      <text x="687" y="421">Event-Driven</text>
+      <text x="786" y="421">Java</text>
+      <text x="871" y="421">Node.js</text>
+      <text x="958" y="421">CDK</text>
+      <text x="1062" y="421">Terraform</text>
+    </g>
+    <text x="520" y="467" fill="#59636E" font-size="13">$ systems.status</text>
+    <text x="659" y="467" fill="#1A7F37" font-size="13">operational</text>
+    <rect x="744" y="454" width="8" height="15" fill="#1A7F37">
+      <animate attributeName="opacity" values="1;0;1" dur=".9s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="484" y="31" width="666" height="18" fill="#0969DA" opacity=".025">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 430;0 0" dur="10s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
