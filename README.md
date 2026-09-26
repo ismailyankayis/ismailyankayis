@@ -10,5 +10,6 @@
 
 ## Connect
 
+[![Website](https://img.shields.io/badge/Website-Visit-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ismailyankayis.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ismailyankayis/)
 [![Email](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ismailyankayis@gmail.com)
