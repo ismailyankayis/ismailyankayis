@@ -6,7 +6,7 @@
 
 ## Core stack
 
-`TypeScript` `Java` `Node.js` `AWS` `Lambda` `API Gateway` `SQS` `SNS` `EventBridge` `AWS CDK` `Terraform` `MongoDB` `PostgreSQL` `DynamoDB`
+`AWS` `TypeScript` `Java` `Node.js` `Event-Driven` `IaC` `Lambda` `API Gateway` `SQS` `SNS` `EventBridge` `MongoDB` `PostgreSQL` `DynamoDB`
 
 ## Connect
 
